@@ -11,7 +11,7 @@
  * - An SQLite database named without a path lives in var/storage/sqlite3/ (eZSQLite3DB::filePath()); the editor gets
  *   that path relative to the installation root, which the SQLite driver resolves against DSE_SQLITE_BASE.
  *
- * @copyright Copyright (C) 1998 - 2026 Exponential Foundation and 7x. All rights reserved.
+ * @copyright Copyright (C) 1998 - 2026 Exponential Foundation and 7x; All rights reserved.
  * @license GNU General Public License v2.0 (or any later version)
  * @package sevenx_dse
  */
