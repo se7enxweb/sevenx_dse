@@ -8,7 +8,7 @@
         "source": "https://github.com/se7enxweb/sevenx_dse"
     },
     "license": "GPL-2.0-or-later",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "authors": [
         {
             "name": "7x",
@@ -31,7 +31,7 @@
     "require": {
         "php": ">=8.0",
         "ext-json": "*",
-        "se7enxweb/exponential-legacy-installer": "*"
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
     },
     "require-dev": {
         "vrana/jush": "@dev",
@@ -59,6 +59,7 @@
     },
     "extra": {
         "installer-name": "sevenx_dse",
+        "exponential-extension-name": "sevenx_dse",
         "ezpublish-legacy-extension-name": "sevenx_dse"
     }
 }
