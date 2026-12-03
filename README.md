@@ -314,3 +314,5 @@ These show the first release, before the dashboard and the admin4 styling; the c
 <img width="1608" height="933" alt="sevenx_dse 1.0: AdminNeo inside the admin3 administration" src="https://github.com/user-attachments/assets/a04f105f-0a10-429e-970f-60baf7cc6491" />
 
 <img width="1719" height="933" alt="sevenx_dse 1.0: browsing a table" src="https://github.com/user-attachments/assets/5b86a7a3-8cf3-462b-aacb-b8800822a697" />
+
+**Official status:** Officially Supported for Exponential 6.

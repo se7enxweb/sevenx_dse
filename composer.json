@@ -58,6 +58,7 @@
         "ext-pdo_oci": "PDO driver for Oracle databases"
     },
     "extra": {
+        "exponential": { "status": "supported" },
         "installer-name": "sevenx_dse",
         "exponential-extension-name": "sevenx_dse",
         "ezpublish-legacy-extension-name": "sevenx_dse"
