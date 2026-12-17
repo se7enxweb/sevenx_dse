@@ -67,7 +67,7 @@ running a one-off query. It is not a tool for editors, and it bypasses every che
 
 - Exponential 6.x, 6.0.15 or later. The views extend the kernel's `Exponential\Runnable\ModuleView`, which was added
   in the 6.0.15 line, and the dashboard uses the admin4 design's components and tokens.
-- PHP 8.0 or later (used up to PHP 8.5), with `ext-json` and the PHP extension of each database driver you want to
+- PHP 8.0 or later (used up to PHP 8.6), with `ext-json` and the PHP extension of each database driver you want to
   use (`mysqli` for MySQL/MariaDB, `pgsql` or `pdo_pgsql` for PostgreSQL, `sqlite3` or `pdo_sqlite` for SQLite ...).
 - An administrator account whose role has the `dse` policy (see [Permissions](#permissions)).
 
